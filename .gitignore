@@ -1,0 +1,75 @@
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.py[cod]
+
+# Local database / user data
+backend/astroagent.db
+backend/astroagent.db-*
+*.sqlite
+*.sqlite3
+
+# Frontend builds and packages
+frontend/node_modules/
+frontend/dist/
+frontend/coverage/
+
+# Secrets and local config
+.env
+.env.*
+!.env.example
+frontend/.env.local
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json
+.idea/
+ 
+# Migration backups and local database copies
+.astroagent_backups/
+_migration_backups/
+*.py.bak
+*.phase*.bak
+*.sectionrepair.bak
+*.db
+*.db-*
+*.db.bak
+
+# Private data and credentials
+.env
+.env.*
+*.db
+*.db-*
+*.sqlite
+*.sqlite3
+*.pem
+*.key
+*.pfx
+*.log
+
+# Backups and archives
+.astroagent_backups/
+_migration_backups/
+*.bak
+*.zip
+
+# Dependencies and generated files
+.venv/
+node_modules/
+__pycache__/
+.pytest_cache/
+dist/
+
+
+releases/
+backend/AstroAgent_*.txt
+*.sqlite-wal
+*.sqlite-shm
+*.sqlite3-wal
+*.sqlite3-shm
